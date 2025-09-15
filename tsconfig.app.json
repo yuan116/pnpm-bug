@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        // Base Options
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["./src/ts/*"]
+        },
+
+        // Transpiling Options & Bundling via vite for Browser Usage
+        "noEmit": true
+    },
+    "extends": "./node_modules/@yuan116/js-configs/dist/tsconfig.browser.json",
+    "include": ["./src/ts/**/*.ts"]
+}

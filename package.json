@@ -1,0 +1,28 @@
+{
+    "version": "0.0.1",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "pnpm exec vite build",
+        "clean-cache": "pnpm exec rimraf ./node_modules/.cache",
+        "dev": "pnpm exec vite",
+        "lint": "pnpm exec eslint . --cache --cache-location './node_modules/.cache/eslint/' --cache-strategy metadata",
+        "lint-config": "pnpm exec eslint-config-inspector",
+        "prettier": "pnpm exec prettier . --write --list-different --cache --cache-strategy metadata",
+        "ts-check": "pnpm exec tsc --build --noEmit"
+    },
+    "devDependencies": {
+        "@eslint/config-inspector": "^1.2.0",
+        "@types/fs-extra": "^11.0.4",
+        "@yuan116/js-configs": "gitlab:yuan116/js-configs#semver:1.7.0",
+        "@yuan116/vite-plugin-spa-html-enhancer": "gitlab:yuan116/vite-plugins#path:/packages/spa-html-enhancer&semver:1.6.0",
+        "@yuan116/vite-plugin-split-chunk": "gitlab:yuan116/vite-plugins#path:/packages/split-chunk&semver:1.6.0",
+        "eslint": "^9.35.0",
+        "fs-extra": "^11.3.1",
+        "prettier": "^3.6.2",
+        "rimraf": "^6.0.1",
+        "typescript": "^5.9.2",
+        "vite": "^6.3.6"
+    },
+    "packageManager": "pnpm@10.15.1"
+}

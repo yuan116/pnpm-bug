@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        // Base Options
+        "baseUrl": ".",
+
+        // Transpiling Options & Running via Node JS
+        "noEmit": true
+    },
+    "extends": "./node_modules/@yuan116/js-configs/dist/tsconfig.node.json",
+    "include": ["./vite.config.ts"]
+}
